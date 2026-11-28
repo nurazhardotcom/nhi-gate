@@ -1,0 +1,41 @@
+# Common Lisp / SBCL build & FASL artifacts
+*.fasl
+*.lx64fsl
+*.dx64fsl
+*.dfsl
+*.cfsl
+*.ufsl
+*.abcl
+*.x86f
+*.sse2f
+*.o
+*.so
+*.core
+/nhi-gate
+
+# Secrets & environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.jwk
+*.jwks.json
+secrets/
+
+# Local sexp state, data, and logs
+*.sexp
+data/
+state/
+*.log
+
+# Editor & OS artifacts
+*~
+*.swp
+*.swo
+.#*
+\#*#
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
